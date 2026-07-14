@@ -1,0 +1,140 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+
+    background:#000;
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    width:100vw;
+    height:100vh;
+
+    overflow:hidden;
+
+}
+
+/* ---------- Loading ---------- */
+
+#loading-screen{
+
+    position:absolute;
+
+    inset:0;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:center;
+
+    background:black;
+
+    z-index:100;
+
+}
+
+.logo{
+
+    font-size:3rem;
+
+    color:#8fd67b;
+
+    margin-bottom:15px;
+
+}
+
+.tagline{
+
+    color:#aaa;
+
+    text-align:center;
+
+    line-height:1.6;
+
+}
+
+/* ---------- Main App ---------- */
+
+#app{
+
+    display:none;
+
+    width:100%;
+
+    max-width:450px;
+
+    text-align:center;
+
+    padding:25px;
+
+}
+
+.title{
+
+    color:#8fd67b;
+
+    margin-bottom:30px;
+
+}
+
+#plantImage{
+
+    width:220px;
+
+    image-rendering:pixelated;
+
+    margin-bottom:20px;
+
+}
+
+#status{
+
+    color:#8fd67b;
+
+    margin-bottom:12px;
+
+}
+
+#dialogue{
+
+    color:#ddd;
+
+    min-height:45px;
+
+    margin-bottom:25px;
+
+}
+
+.moistureBox{
+
+    border:2px solid #8fd67b;
+
+    border-radius:20px;
+
+    padding:15px;
+
+}
+
+.moistureBox p{
+
+    color:#888;
+
+    margin-bottom:10px;
+
+}
+
+#moistureValue{
+
+    color:white;
+
+}
