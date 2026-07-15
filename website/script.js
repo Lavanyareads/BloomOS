@@ -1,3 +1,4 @@
+import { db, ref, onValue } from "./firebase.js";
 // ---------- Loading ----------
 
 setTimeout(() => {
